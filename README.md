@@ -1,6 +1,6 @@
 ## Hey, I'm Alex
 
-CPA in Utah, girl dad, and not an engineer. I build real things with AI anyway.
+CPA in Utah, girl dad, and not an engineer. I build real things with AI.
 
 **[Looped In](https://loopedinapp.io)**: I built it from scratch with AI, front end and back end, and launched it on the App Store in September 2026. It started as my wife's idea after years of juggling a different app for every school, team and activity. Now you screenshot a schedule, email or group chat and the AI pulls out the events and to-dos. Each kid, team or trip gets its own Loop. [Get it on the App Store](https://apps.apple.com/us/app/looped-in-life-organized/id6785597361)
 
